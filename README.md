@@ -76,8 +76,11 @@ pre-commit install
 pre-commit install --hook-type commit-msg
 
 # 4. Point Pulumi at your org and create a stack
-pulumi login                          # if not already authenticated
-pulumi stack init <org>/<stack>       # replace <org> with your Pulumi org
+# If not already authenticated
+pulumi login
+
+# Replace <org> with your Pulumi org, <stack> with your stack name
+pulumi stack init <org>/<stack>
 
 # 5. (Optional) override the default team name
 pulumi config set teamName billing
